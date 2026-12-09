@@ -1,0 +1,50 @@
+/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
+   HTML content. To learn how to do something, just try searching Google for questions like
+   "how to change link color." */
+
+/* CSS HEX */
+:root {
+  --tangerine-dream: #e88d67ff; /*orange*/
+  --rosy-taupe: #bb999cff; /*mauve orangé*/
+  --lavender-grey: #9999c3ff; /*mauve bleuté*/
+  --wisteria-blue: #7b8cdeff; /*bleu lavande*/
+  --frozen-water: #c0e6deff; /*bleu kaki*/
+}
+
+body {
+  background-color: var(--tangerine-dream);
+  color: black;
+  font-family: Verdana;
+  display : flex;
+  flex-direction : column;
+  justify-content : center;
+  align-items: center;
+}
+
+main {
+  width : 70%;
+  background-color: white;
+  box-sizing: border-box;
+  height: 100vh;
+  top: 10%;
+  padding: 1vh 2vw;
+}
+
+footer{
+  width: 70%;
+  background-color: white;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  padding: 1vh 2vw;
+  margin-top : 1em;
+}
+.foot_icon{
+  background-image: url("/Lucky_Foot_icon.webp");
+  background-repeat: no-repeat;
+  background-size: 300px;
+  height: 300px;
+  width: 300px;
+  display: block;
+  image-rendering: pixelated;
+}
