@@ -30,6 +30,11 @@ main {
   padding: 1vh 2vw;
 }
 
+main img {
+  width: 100px;
+  height: auto;
+}
+
 footer{
   width: 70%;
   background-color: white;
